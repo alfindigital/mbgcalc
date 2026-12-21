@@ -134,7 +134,7 @@ scripts/generate-sitemap.ts   # generate sitemap.xml saat build
 
 - [Kompas, Anggaran MBG 2026 Rp 335 T](https://nasional.kompas.com/read/2026/01/19/20333411/anggaran-mbg-tahun-2026-meroket-jadi-rp-335-triliun)
 - [Bloomberg Technoz, Rincian pagu Rp 268 T + standby Rp 67 T](https://www.bloombergtechnoz.com/detail-news/96576/anggaran-mbg-2026-tembus-rp335-t-alokasi-beli-makanan-cuma-76)
-- [Badan Gizi Nasional (BGN)](https://bgn.go.id/)
+- [Badan Gizi Nasional (BGN)](https://www.bgn.go.id/)
 
 ---
 
