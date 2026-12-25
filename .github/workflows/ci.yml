@@ -31,5 +31,12 @@ jobs:
       - name: Build
         run: npm run build
 
+      # Unit tests never load the built files: a bad chunk split once left the live page blank.
+      - name: Built page renders in a real browser
+        run: |
+          npx vite preview --port 4173 &
+          curl -s --retry 15 --retry-delay 1 --retry-connrefused -o /dev/null http://localhost:4173/
+          google-chrome --headless --no-sandbox --virtual-time-budget=10000 --dump-dom http://localhost:4173/ | grep -q '<h1'
+
       - name: Audit dependencies (high+)
         run: npm audit --audit-level=high
