@@ -89,7 +89,7 @@ cp .env.example .env.local
 
 | Variabel | Default | Keterangan |
 |---|---|---|
-| `VITE_SITE_URL` | `https://YOUR_DOMAIN` | URL produksi untuk OG tags & canonical |
+| `VITE_SITE_URL` | `https://mbgcal.lovable.app` | URL produksi untuk OG tags & canonical |
 
 ---
 
